@@ -1,0 +1,96 @@
+/* content.css - Styles injected into webpages */
+
+#hs-save-popup {
+  position: absolute;
+  z-index: 2147483647;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: #0f0f0f;
+  border: 1px solid #2a2a2a;
+  border-radius: 10px;
+  padding: 8px 12px;
+  box-shadow: 0 8px 32px rgba(0,0,0,0.4), 0 0 0 1px rgba(255,255,255,0.05);
+  font-family: 'Segoe UI', system-ui, sans-serif;
+  font-size: 13px;
+  color: #f0f0f0;
+  white-space: nowrap;
+  opacity: 0;
+  transform: translateY(6px) scale(0.97);
+  transition: opacity 0.18s ease, transform 0.18s ease;
+  pointer-events: auto;
+}
+
+#hs-save-popup.hs-visible {
+  opacity: 1;
+  transform: translateY(0) scale(1);
+}
+
+.hs-icon {
+  color: #f5c542;
+  font-size: 14px;
+}
+
+.hs-label {
+  color: #ccc;
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 0.01em;
+}
+
+.hs-btn {
+  border: none;
+  border-radius: 6px;
+  padding: 4px 12px;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.15s ease;
+  font-family: inherit;
+}
+
+.hs-save-btn {
+  background: #f5c542;
+  color: #0f0f0f;
+}
+
+.hs-save-btn:hover {
+  background: #ffd966;
+  transform: scale(1.04);
+}
+
+.hs-cancel-btn {
+  background: transparent;
+  color: #888;
+  padding: 4px 8px;
+}
+
+.hs-cancel-btn:hover {
+  color: #fff;
+}
+
+/* Toast notification */
+#hs-toast {
+  position: fixed;
+  bottom: 28px;
+  right: 28px;
+  z-index: 2147483647;
+  background: #0f0f0f;
+  color: #f5c542;
+  border: 1px solid #2a2a2a;
+  border-radius: 10px;
+  padding: 10px 18px;
+  font-family: 'Segoe UI', system-ui, sans-serif;
+  font-size: 13px;
+  font-weight: 600;
+  box-shadow: 0 8px 32px rgba(0,0,0,0.35);
+  opacity: 0;
+  transform: translateY(10px);
+  transition: opacity 0.3s ease, transform 0.3s ease;
+  pointer-events: none;
+}
+
+#hs-toast.hs-toast-visible {
+  opacity: 1;
+  transform: translateY(0);
+}

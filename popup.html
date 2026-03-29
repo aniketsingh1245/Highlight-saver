@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Highlight Saver</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <div class="app">
+    <!-- Header -->
+    <header class="header">
+      <div class="header-left">
+        <span class="logo-icon">✦</span>
+        <div>
+          <h1 class="app-title">Highlight Saver</h1>
+          <p class="app-sub">Your saved passages</p>
+        </div>
+      </div>
+      <div class="header-right">
+        <span class="count-badge" id="count-badge">0</span>
+        <button class="clear-all-btn" id="clear-all-btn" title="Clear all highlights">⌫ Clear All</button>
+      </div>
+    </header>
+
+    <!-- API Key Section (for AI Summarize) -->
+    <div class="api-section" id="api-section">
+      <div class="api-row">
+        <span class="api-label">OpenAI Key</span>
+        <input type="password" id="api-key-input" placeholder="sk-..." class="api-input" />
+        <button class="api-save-btn" id="api-save-btn">Save</button>
+      </div>
+      <p class="api-hint" id="api-hint">Add your key to enable AI summaries</p>
+    </div>
+
+    <!-- Search -->
+    <div class="search-wrap">
+      <span class="search-icon">⌕</span>
+      <input type="text" id="search-input" placeholder="Search highlights…" class="search-input" />
+    </div>
+
+    <!-- Highlights List -->
+    <div class="highlights-list" id="highlights-list">
+      <div class="empty-state" id="empty-state">
+        <div class="empty-icon">✦</div>
+        <p>No highlights yet.</p>
+        <p class="empty-hint">Select text on any page and click "Save Highlight?"</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Delete confirm modal -->
+  <div class="modal-overlay" id="modal-overlay" style="display:none;">
+    <div class="modal">
+      <p class="modal-text">Delete this highlight?</p>
+      <div class="modal-actions">
+        <button class="modal-btn modal-cancel" id="modal-cancel">Cancel</button>
+        <button class="modal-btn modal-confirm" id="modal-confirm">Delete</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
